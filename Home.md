@@ -2,7 +2,7 @@
 
 ## Team 31
 
-### ECE 412 + 413 -- Winter + Spring 2015
+### ECE 412 + 413 Capstone Project -- Winter + Spring 2015
 
 ### Project Outline
 
@@ -12,5 +12,6 @@ Our goal is to design a small, low cost, and self-contained board with sensors u
 
 Additionally, through the use of a dynamo, we aim to provide a method to use rider effort to generate and provide power to the OBI unit.
 
-
 [Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
+
+### Project Documents
