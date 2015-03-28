@@ -4,4 +4,13 @@
 
 ### ECE 412 + 413 -- Winter + Spring 2015
 
+### Project Outline
+
+The Open Bike Initiative (OBI) is a bike sharing model project based on open source software and hardware. The design implements a locking mechanism unit with GPS and cellular modules capable of attaching to any bicycle. The units communicate through client and server side software in order to manage the OBI system.
+
+Our goal is to design a small, low cost, and self-contained board with sensors used to measure a bicycle riders’ exposure to air pollution. It will collect and send real time air quality information over an RS232 interface as requested by the OBI system.
+
+Additionally, through the use of a dynamo, we aim to provide a method to use rider effort to generate and provide power to the OBI unit.
+
+
 [Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
