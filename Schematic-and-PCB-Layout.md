@@ -5,4 +5,4 @@ After several revisions, the following was designed for the AQSH. Eagle files ca
 
 ![PCB Final](https://raw.githubusercontent.com/alaviali/OBI/master/Images/PCB_Final.png)
 
-[Schematic](OBI/Schematic/OBI_SlaveBoard_final.sch)
+[Eagle Files](https://github.com/alaviali/OBI/blob/master/Download%20Files/Eagle%20Files.zip?raw=true)
