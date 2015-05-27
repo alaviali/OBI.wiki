@@ -23,4 +23,4 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 [Current Schematic and PCB Layout]
 (https://github.com/alaviali/OBI/wiki/Schematic-and-PCB-Layout)
 
-[Sensor data collection code] (https://github.com/alaviali/OBI/tree/master/Merged) - current revision of code for sensor data collection
+[Sensor data collection code] (https://github.com/alaviali/OBI/tree/master/frontbox_solo) - current revision of code for sensor data collection running on standalone front box with SD card and GPS.
