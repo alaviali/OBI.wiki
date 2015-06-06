@@ -2,7 +2,7 @@
 
 ## Team 31
 
-### ECE 412 + 413 Capstone Project -- Winter + Spring 2015
+### Portland State University ECE Capstone Project: Winter & Spring 2015
 
 ### Project Outline
 
