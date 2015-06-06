@@ -6,7 +6,7 @@
 
 ### Winter & Spring 2015
 
-### Project Outline
+#### Project Outline
 
 The Open Bike Initiative (OBI) is a bike sharing model project based on open source software and hardware. The design implements a locking mechanism unit with GPS and cellular modules capable of attaching to any bicycle. The units communicate through client and server side software in order to manage the OBI system.
 
