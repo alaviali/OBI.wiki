@@ -10,13 +10,13 @@
 
 The Open Bike Initiative (OBI) is a bike sharing model project based on open source software and hardware. The design implements a locking mechanism unit with GPS and cellular modules capable of attaching to any bicycle. The units communicate through client and server side software in order to manage the OBI system.
 
-Our goal is to design a small, low cost, and self-contained board with sensors used to measure a bicycle riders’ exposure to air pollution. It will collect and send real time air quality information over an RS232 interface as requested by the OBI system.
+Our goal is the design of a design a small, low cost, and self-contained board with sensors used to measure a bicycle riders’ exposure to air pollution and correlate the data with GPS. It collects, stores, and can send real time air quality information over an RS232 interface as requested by the OBI system.
 
 Additionally, through the use of a dynamo, we aim to provide a method to use rider effort to generate and provide power to the OBI unit.
 
 [Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
 
-#### Project Documents
+#### Project Documents and Presentations
 
 [Project Schedule](https://github.com/alaviali/OBI/blob/master/Schedule/OBI_AQSH_Sched.pdf)
 
@@ -26,3 +26,5 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 (https://github.com/alaviali/OBI/wiki/Schematic-and-PCB-Layout)
 
 [Sensor data collection code] (https://github.com/alaviali/OBI/tree/master/frontbox_solo) - current revision of code for sensor data collection running on standalone front box with SD card and GPS.
+
+[Project Presentation](https://docs.google.com/presentation/d/1shvg25njUdZyEOkhB_eXNmXU9V68t8GPqs7e29hbe8Y/edit?usp=sharing)
