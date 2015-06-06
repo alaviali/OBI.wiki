@@ -16,7 +16,7 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 [Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
 
-### Project Documents
+#### Project Documents
 
 [Project Schedule](https://github.com/alaviali/OBI/blob/master/Schedule/OBI_AQSH_Sched.pdf)
 
