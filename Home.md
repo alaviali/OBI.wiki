@@ -14,7 +14,9 @@ Our goal is the design of a design a small, low cost, and self-contained board w
 
 Additionally, through the use of a dynamo, we aim to provide a method to use rider effort to generate and provide power to the OBI unit.
 
-[Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
+[Initial Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
+
+[Final Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-final.pdf)
 
 #### Project Documents and Presentations
 
