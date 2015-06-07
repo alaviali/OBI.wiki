@@ -24,7 +24,9 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 [Meeting Minutes](https://github.com/alaviali/OBI/wiki/Meeting-Minutes)
 
-[Design Requirements](https://github.com/alaviali/OBI/blob/master/Design%20Requirements/OBIAQSH%20Design%20Requirements.pdf)
+[Initial Design Requirements](https://github.com/alaviali/OBI/blob/master/Design%20Requirements/OBIAQSH%20Design%20Requirements.pdf)
+
+[Final Design Requirements](https://github.com/alaviali/OBI/blob/master/Design%20Requirements/OBIAQSH%20Design%20Requirements_adjusted.pdf)
 
 [Current Schematic and PCB Layout]
 (https://github.com/alaviali/OBI/wiki/Schematic-and-PCB-Layout)
