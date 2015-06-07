@@ -35,4 +35,6 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 [Sensor data collection code] (https://github.com/alaviali/OBI/tree/master/frontbox_solo) - current revision of code for sensor data collection running on standalone front box with SD card and GPS.
 
+[Weekly Progress Reports](https://github.com/alaviali/OBI/blob/master/Weekly%20Reports/OBICapstone2015WeeklyReports.pdf)
+
 [Project Presentation](https://docs.google.com/presentation/d/1shvg25njUdZyEOkhB_eXNmXU9V68t8GPqs7e29hbe8Y/edit?usp=sharing)
