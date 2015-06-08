@@ -1,1 +1,1 @@
-![Test Plan](https://github.com/alaviali/OBI/blob/master/Test%20Plan/AQSHtestplan.docx.pdf)
+[The Test plan can be viewed and downloaded here](https://github.com/alaviali/OBI/blob/master/Test%20Plan/AQSHtestplan.docx.pdf)
