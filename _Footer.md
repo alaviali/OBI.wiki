@@ -1,1 +1,1 @@
-This capstone project at the Maseeh College of Electrical and Computer Engineering at Portland State University is the group effort of: **Ali Alavi, Robert Flory, Meng Lei, & Pedro Munoz**.
+This capstone project at the Maseeh College of Engineering and Computer Science at Portland State University is the group effort of: **Ali Alavi, Robert Flory, Meng Lei, & Pedro Munoz**.
