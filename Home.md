@@ -38,4 +38,6 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 [Weekly Progress Reports](https://github.com/alaviali/OBI/blob/master/Weekly%20Reports/OBICapstone2015WeeklyReports.pdf)
 
+[Project Test Plan](https://github.com/alaviali/OBI/blob/master/Test%20Plan/AQSHtestplan.docx.pdf)
+
 [Project Presentation Slides](https://docs.google.com/presentation/d/1shvg25njUdZyEOkhB_eXNmXU9V68t8GPqs7e29hbe8Y/edit?usp=sharing)
