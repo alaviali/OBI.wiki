@@ -43,3 +43,5 @@ _This Project was showcased as part of the Portland, Oregon initiative at Global
 [Project Test Plan](https://github.com/alaviali/OBI/blob/master/Test%20Plan/AQSHtestplan.docx.pdf)
 
 [Project Presentation Slides](https://docs.google.com/presentation/d/1shvg25njUdZyEOkhB_eXNmXU9V68t8GPqs7e29hbe8Y/edit?usp=sharing)
+
+[Project Poster Presentation] (https://raw.githubusercontent.com/alaviali/OBI/master/Poster%20Presentation/OBI%20AQSH%20Poster_final1.jpg)
