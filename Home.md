@@ -28,8 +28,9 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 [Final Design Requirements](https://github.com/alaviali/OBI/blob/master/Design%20Requirements/OBIAQSH%20Design%20Requirements_adjusted.pdf)
 
-[Current Schematic and PCB Layout]
-(https://github.com/alaviali/OBI/wiki/Schematic-and-PCB-Layout)
+[System Overview](https://github.com/alaviali/OBI/wiki/System-Design-Overview)
+
+[Current Schematic and PCB Layout](https://github.com/alaviali/OBI/wiki/Schematic-and-PCB-Layout)
 
 [Programming WorkLog](https://github.com/alaviali/OBI/wiki/Programming-WorkLog)
 
