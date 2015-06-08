@@ -16,6 +16,10 @@ Additionally, through the use of a dynamo, we aim to provide a method to use rid
 
 _This Project was showcased as part of the Portland, Oregon initiative at Global City Teams Challenge 2015 in Washington DC._
 
+![box1](https://raw.githubusercontent.com/alaviali/OBI/master/Images/IMG_3593.JPG)
+![box2](https://raw.githubusercontent.com/alaviali/OBI/master/Images/IMG_3595.JPG)
+![Robert](https://raw.githubusercontent.com/alaviali/OBI/master/Images/IMG_3590.JPG)
+
 [Initial Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
 
 [Final Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-final.pdf)
