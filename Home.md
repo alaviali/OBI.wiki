@@ -14,7 +14,7 @@ Our goal is the design of a design a small, low cost, and self-contained board w
 
 Additionally, through the use of a dynamo, we aim to provide a method to use rider effort to generate and provide power to the OBI unit.
 
-_This Project was showcased as part of the Portland, Oregon initiative at Global City Teams Challenge 2015 in Washington DC. It was also the winner of the "Best Poster & Presentation" award at the PSU Maseeh College of Engineering and Computer Science._
+_This Project was showcased as part of the Portland, Oregon initiative at Global City Teams Challenge 2015 in Washington DC._
 
 [Initial Project Proposal](https://github.com/alaviali/OBI/blob/master/Proposal/OpenBikeInitiativeProjectProsopal-1.pdf)
 
