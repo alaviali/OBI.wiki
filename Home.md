@@ -44,4 +44,4 @@ _This Project was showcased as part of the Portland, Oregon initiative at Global
 
 [Project Presentation Slides](https://docs.google.com/presentation/d/1shvg25njUdZyEOkhB_eXNmXU9V68t8GPqs7e29hbe8Y/edit?usp=sharing)
 
-[Project Poster Presentation] (https://raw.githubusercontent.com/alaviali/OBI/master/Poster%20Presentation/OBI%20AQSH%20Poster_final1.jpg)
+[Project Poster Presentation] (https://raw.githubusercontent.com/alaviali/OBI/master/Poster%20Presentation/OBI%20AQSH%20Poster_final1.jpg) _Winner of the "Best Poster & Presentation" award at the PSU Maseeh College of Engineering and Computer Science._
